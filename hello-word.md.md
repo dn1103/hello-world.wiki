@@ -1,11 +1,5 @@
-http://192.168.131.211:7777/practice/test2/wikis/page1.md
 
-../wikis/page1.md
-
-[Link to Related Page](../page1.md) 
-
-[Page1](./page1.md) 
-[Page1](/page1.md) 
+[Page1](/home) 
 
 3.3	开发人员使用指南（git在团队当中的使用流程）
 ----
